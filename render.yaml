@@ -1,0 +1,12 @@
+type: web
+name: webhook
+runtime: python
+buildCommand: pip install -r requirements.txt
+startCommand: gunicorn main:app
+envVars:
+  - key: SUPABASE_URL
+    sync: false
+  - key: SUPABASE_KEY
+    sync: false
+  - key: TON_WALLET_ADDRESS
+    sync: false
